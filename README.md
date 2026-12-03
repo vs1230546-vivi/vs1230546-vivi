@@ -1,37 +1,32 @@
 
-# Hi, I am Vipul Sharma! 👋
+# Hi, I'm Vipul Sharma! 👋
 
 ## About Me
-
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram
-- Currently learning Python, Linux, Git and GitHub workflows.
-- Interested in Artificial Intelligence and Machine Learning (AI/ML).
-- Building my programming skills through practical projects.
+- 🎓 B.Tech CSE Student at K.R. Mangalam University.
+- 💻 Learning Python, Java, Linux and Web Development.
+- 🚀 Interested in Artificial Intelligence and Data Science.
+- 🌱 Improving my technical skills through practical projects.
 
 ## Technical Skills
 
-| Category | Technologies |
+| Category | Skills |
 |---|---|
-| Languages | Python (Beginner), Bash / Shell Scripting |
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
-| Concepts | File Systems, REST APIs, Markdown, Git Workflows |
+| Programming | Python, Java |
+| Web Development | HTML, CSS, JavaScript |
+| Tools | Git, GitHub, Linux |
+| Other | REST APIs, Bash Scripting |
 
-## Featured Projects
+## My Projects
 
-### CSE103 Lab — LAB 3
+### 1. DeveloperPortfolio
+A capstone project demonstrating Linux commands, Bash scripting, GitHub workflows and REST API interaction.
 
-[View Project](https://github.com/vs1230546-vivi/cse103-lab-LAB3)
+🔗 [View DeveloperPortfolio](https://github.com/vs1230546-vivi/DeveloperPortfolio)
 
-Git workflows, API interaction, debugging and Markdown documentation.
-
-## Currently Working On
-
-- Semester 1 lab projects
-- Improving Python programming skills
-- Learning AI/ML fundamentals
-- Building problem-solving habits
+### 2. ATS Resume Checker
+A project focused on analysing resumes against job descriptions and checking their ATS compatibility.
 
 ## Connect With Me
 
-- LinkedIn: linkedin.com/in/vipul-sharma-70642a332
-- email : 2601730214@krmu.edu.in
+- GitHub: [vs1230546-vivi](https://github.com/vs1230546-vivi)
+- Email: vs1230546@gmail.com
